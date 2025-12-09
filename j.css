@@ -1,0 +1,12 @@
+.container{
+    display:grid;
+    place-items: center;
+    background-color: aqua;
+    height: 100vh;
+}
+.circle{
+    height:100px;
+    width:100px;
+    background-color: red;
+    border-radius:50px;
+}
